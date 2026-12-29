@@ -1,0 +1,505 @@
+[
+ {
+  "id": "upi-1",
+  "name": "ARAGONICA",
+  "project": "Aragonica Expedition: Offline 3D Maritime Chemistry Simulation Integrated with an ESP32 Controller for Sustainable STEAM Education",
+  "category": "Capstone Design",
+  "uni": "UPI",
+  "university": "Universitas Pendidikan Indonesia",
+  "department": "Chemistry Education Study Program",
+  "supervisors": [
+   "Triannisa Rahmawati, S.Pd., M.Si."
+  ],
+  "leader": "Tasya Alya Kamila",
+  "members": [
+   "Tasya Alya Kamila",
+   "Muhamad Akbar Imron"
+  ],
+  "blurb": "An offline 3D game about ocean acidification, played with a custom wireless controller, for coastal and remote high schools.",
+  "photo": "upi-1",
+  "focus": 100
+ },
+ {
+  "id": "upi-2",
+  "name": "RECLAIM",
+  "project": "RECLAIM: ESP32-Based Smart Soil Monitoring and Precision Remediation System Using Biochar-Zeolite Adsorbents for Post-Mining and Degraded Land Recovery",
+  "category": "Capstone Design",
+  "uni": "UPI",
+  "university": "Universitas Pendidikan Indonesia",
+  "department": "Computer Science Education Study Program",
+  "supervisors": [
+   "Triannisa Rahmawati, S.Pd., M.Si."
+  ],
+  "leader": "Muhamad Akbar Imron",
+  "members": [
+   "Muhamad Akbar Imron",
+   "Tasya Alya Kamila",
+   "Asyifa Andam Dewi"
+  ],
+  "blurb": "A soil monitor and automatic treatment unit for land damaged by mining, using biochar and zeolite.",
+  "photo": "upi-2",
+  "focus": 100
+ },
+ {
+  "id": "upi-3",
+  "name": "CHEMITAP",
+  "project": "ChemiTap: Tangible RFID-Based Molecular Synthesis and Chemical Reaction Simulator for Accessible Green STEAM Education",
+  "category": "Capstone Design",
+  "uni": "UPI",
+  "university": "Universitas Pendidikan Indonesia",
+  "department": "Chemistry Education Study Program",
+  "supervisors": [
+   "Triannisa Rahmawati, S.Pd., M.Si."
+  ],
+  "leader": "Tasya Alya Kamila",
+  "members": [
+   "Tasya Alya Kamila",
+   "Faldhi Muhammad Ariefaldh",
+   "Muthi'ah Ahdiyati Hambali"
+  ],
+  "blurb": "A tap-and-learn device that turns building molecules into something students can hold.",
+  "photo": "upi-3",
+  "focus": 100
+ },
+ {
+  "id": "upi-4",
+  "name": "SPECTRA",
+  "project": "Spectra: Microcontroller-Based Color, Temperature, and pH Solution Detector with Braille Buttons and Voice Output as an Inclusive Chemistry Practicum Aid",
+  "category": "Capstone Design",
+  "uni": "UPI",
+  "university": "Universitas Pendidikan Indonesia",
+  "department": "Chemistry Education Program",
+  "supervisors": [
+   "Triannisa Rahmawati, S.Pd., M.Si."
+  ],
+  "leader": "Aam Amalyah",
+  "members": [
+   "Aam Amalyah",
+   "Maritza Aurelia",
+   "Muhammada Azri Ryandika Putra"
+  ],
+  "blurb": "A detector for color, temperature and pH with Braille buttons and voice output.",
+  "photo": "upi-4",
+  "focus": 100
+ },
+ {
+  "id": "upi-5",
+  "name": "G-PRINT",
+  "project": "G-PRINT: A Portable Gas Fingerprint Device Using an MQ Sensor Array and Machine Learning for Early Detection of Fermentation Deviation and Food Spoilage",
+  "category": "Capstone Design",
+  "uni": "UPI",
+  "university": "Universitas Pendidikan Indonesia",
+  "department": "Chemistry Program Study",
+  "supervisors": [
+   "Triannisa Rahmawati, S.Pd., M.Si."
+  ],
+  "leader": "Zahara Nur Mutiara",
+  "members": [
+   "Zahara Nur Mutiara",
+   "Sarah Ayu Sugihartini",
+   "Elfira Arani"
+  ],
+  "blurb": "A portable electronic nose that follows fermentation and catches food spoilage early.",
+  "photo": "upi-5",
+  "focus": 100
+ },
+ {
+  "id": "unila",
+  "name": "CHEMPIONEERS",
+  "project": "CHEMPEN: 3D-Printed Portable Multiparameter Chemical Analyzer with IoT-Based Real-Time Monitoring",
+  "category": "Capstone Design",
+  "uni": "UNILA",
+  "university": "Universitas Lampung",
+  "department": "Mathematics and Natural Sciences Education",
+  "supervisors": [
+   "Mohammad Ahdiat, S.Pd., M.Pkim."
+  ],
+  "leader": "Muhammad Luthfi Handika",
+  "members": [
+   "Muhammad Luthfi Handika",
+   "Niluh Karang Sastri Y",
+   "Angela Merici Restu Herlina"
+  ],
+  "blurb": "A handheld 3D-printed analyzer that reads pH, temperature, conductivity, ORP and turbidity.",
+  "photo": "unila",
+  "focus": 50
+ },
+ {
+  "id": "umrah",
+  "name": "Karya Maritim",
+  "project": "SI-BEKU: Modular Solar-Powered Cold Chain System to Preserve Traditional Fishermen's Catch",
+  "category": "Capstone Design",
+  "uni": "UMRAH",
+  "university": "Universitas Maritim Raja Ali Haji",
+  "department": "Electrical Engineering",
+  "supervisors": [
+   "Basyaruddin Ismail harahap, S.Pd., M.T.",
+   "Dr. Fitriah Khoirunnisa, S.Pd., M.Ed.",
+   "Steva Dara Putri, S.Pd., M.Pd."
+  ],
+  "leader": "Dakar Tarmizi Simanjorang",
+  "members": [
+   "Dakar Tarmizi Simanjorang",
+   "Muhammad Rizky",
+   "Mhd Irfan"
+  ],
+  "blurb": "A solar-powered cold box that keeps traditional fishermen's catch fresh at sea.",
+  "photo": "umrah",
+  "focus": 50
+ },
+ {
+  "id": "unnes-1",
+  "name": "LOKA-AI",
+  "project": "LOKA-AI (Local Offline Knowledge & Artificial intelligence)",
+  "category": "Capstone Design",
+  "uni": "UNNES",
+  "university": "Universitas Negeri Semarang",
+  "department": "FPMIPA",
+  "supervisors": [
+   "Dr. Dimas Gilang Ramadhani, S.Pd., M.Pd."
+  ],
+  "leader": "Ilham Dustin Wicaksono",
+  "members": [
+   "Ilham Dustin Wicaksono",
+   "Khabib Asyhar Ramadhan",
+   "Kholifatul Mutmainah"
+  ],
+  "blurb": "A portable learning hub with an AI assistant that works without internet.",
+  "photo": "unnes-1",
+  "focus": 100
+ },
+ {
+  "id": "unnes-2",
+  "name": "PlantDoc",
+  "project": "PlantDoc - Smart Offline Plant Disease Detector",
+  "category": "Capstone Design",
+  "uni": "UNNES",
+  "university": "Universitas Negeri Semarang",
+  "department": "FPMIPA",
+  "supervisors": [
+   "Harjito, S.Pd., M.Sc."
+  ],
+  "leader": "Adityawan Chandra Pranoto",
+  "members": [
+   "Adityawan Chandra Pranoto",
+   "Ahmad Irfansyah",
+   "Sifaul Jannah"
+  ],
+  "blurb": "An Android app that spots plant diseases through the phone camera, fully offline.",
+  "photo": "unnes-2",
+  "focus": 50
+ },
+ {
+  "id": "unnes-3",
+  "name": "SI-MIKA Squad",
+  "project": "SI-MIKA (Simulator Interaktif Ikatan Kimia)",
+  "category": "Capstone Design",
+  "uni": "UNNES",
+  "university": "Universitas Negeri Semarang",
+  "department": "FPMIPA",
+  "supervisors": [
+   "Harjito, S.Pd., M.Sc."
+  ],
+  "leader": "Laela Seli Aprilia",
+  "members": [
+   "Laela Seli Aprilia",
+   "Najmu Nisa Sufaa't",
+   "Elsa Ayu Rahmawati"
+  ],
+  "blurb": "A board of element tiles that shows chemical bonds forming on screen in real time.",
+  "photo": "unnes-3",
+  "focus": 100
+ },
+ {
+  "id": "unima",
+  "name": "ChemOptics",
+  "project": "ChemOptics 3D: A Reconfigurable Optical Laboratory for Low-Cost STEM Education",
+  "category": "Capstone Design",
+  "uni": "UNIMA",
+  "university": "Universitas Negeri Manado",
+  "department": "FMIPAK",
+  "supervisors": [
+   "Varisky A. Dumanaw, S.Pd, M.Pd"
+  ],
+  "leader": "Rahma Syifa Djafar",
+  "members": [
+   "Rahma Syifa Djafar",
+   "Regina Arsad",
+   "Rommy Chandra Limunandar"
+  ],
+  "blurb": "A low-cost optical lab with swappable modules, 3D-printed parts and a smartphone as the detector.",
+  "photo": "unima",
+  "focus": 60
+ },
+ {
+  "id": "unmul",
+  "name": "MangroFerro Sense",
+  "project": "MangroFerro Sense (App-integrated Eco-Colorimetric Iron Detection Kit)",
+  "category": "Capstone Design",
+  "uni": "UNMUL",
+  "university": "Universitas Mulawarman",
+  "department": "FKIP",
+  "supervisors": [
+   "Dr. Pintaka Kusumaningtyas, S.Pd., M.Si."
+  ],
+  "leader": "Putra Yoga Nugraha",
+  "members": [
+   "Putra Yoga Nugraha",
+   "Alya Syahirah",
+   "Citra Lestari"
+  ],
+  "blurb": "A pocket kit that detects iron in post-mining water with a reagent made from mangrove coffee waste.",
+  "photo": "unmul",
+  "focus": 100
+ },
+ {
+  "id": "ulm",
+  "name": "EcoChem SmartLab",
+  "project": "EcoChem SmartLab: An Adaptive Small-Scale Chemistry Companion for Sustainable School Practicals",
+  "category": "Capstone Design",
+  "uni": "ULM",
+  "university": "Universitas Lambung Mangkurat",
+  "department": "FKIP",
+  "supervisors": [
+   "Yogo Dwi Prasetyo, M.Pd., M.Sc"
+  ],
+  "leader": "Aliman",
+  "members": [
+   "Aliman",
+   "Eirene Kardiani Zalukhu",
+   "Ahmad Khairani"
+  ],
+  "blurb": "A web platform that helps schools plan small-scale chemistry practicals with simple equipment.",
+  "photo": null,
+  "focus": 100
+ },
+ {
+  "id": "undiksha-1",
+  "name": "NTAP",
+  "project": "Cassava Peel Straw",
+  "category": "Capstone Design",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Chemistry",
+  "supervisors": [
+   "Ni Luh Putu Ananda Saraswati, S.Si.,M.Si."
+  ],
+  "leader": "Rakha Kumara Ngapribo",
+  "members": [
+   "Rakha Kumara Ngapribo",
+   "Govin Indrawan",
+   "Jhian Elzabeta Ridialis N"
+  ],
+  "blurb": "A biodegradable drinking straw made from cassava peel starch.",
+  "photo": "undiksha-1",
+  "focus": 100
+ },
+ {
+  "id": "undiksha-2",
+  "name": "PARAMANU",
+  "project": "PARAMANU: Printed Adaptive and Multisensory Molecular Media for Inclusive Chemistry Education Integrating Triple-Chem Learning Model",
+  "category": "Capstone Design",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Chemistry",
+  "supervisors": [
+   "Prof. Drs. I Wayan Muderawan, M.S., Ph.D."
+  ],
+  "leader": "Ni Wayan Ananda Savitri",
+  "members": [
+   "Ni Wayan Ananda Savitri",
+   "Kadek Indah Pratiwi Sari",
+   "Alessandra Jacqueline Aurelia"
+  ],
+  "blurb": "Printed, multisensory molecular models for teaching molecular shapes to every learner.",
+  "photo": "undiksha-2",
+  "focus": 80
+ },
+ {
+  "id": "undiksha-3",
+  "name": "ALOGINGIRLS",
+  "project": "GALANGARD: A Herbal Sun-Protective and Moisturizing Emulgel Formulated with Kaempferia galanga Oil, Aloe vera, and Helianthus annuus Seed Oil for Compromised Skin Barriers",
+  "category": "Capstone Design",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Chemistry",
+  "supervisors": [
+   "apt. I Putu Priyasana, S.Farm., M.Pharm.Sci."
+  ],
+  "leader": "Ni Putu Adinda Sri Adnyaswari",
+  "members": [
+   "Ni Putu Adinda Sri Adnyaswari",
+   "Pande Kadek Dinar Narayanthi",
+   "Fina Yudha Pertiwi Usman"
+  ],
+  "blurb": "A herbal sunscreen and moisturizer from aloe vera, kencur oil and sunflower seed oil.",
+  "photo": "undiksha-3",
+  "focus": 50
+ },
+ {
+  "id": "undiksha-4",
+  "name": "AeroSpiral",
+  "project": "AeroSpiral: Development and Comparative Performance Evaluation of an Archimedean Spiral Wind Turbine for Low-Wind Energy Harvesting",
+  "category": "Capstone Design",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Mathematics",
+  "supervisors": [
+   "Prof. Dr. Gede Suweken, M. Sc."
+  ],
+  "leader": "Pande Putu Keisya Ardiyanti",
+  "members": [
+   "Pande Putu Keisya Ardiyanti",
+   "I Nengah Andika Candra Yoga",
+   "I Gede Jordhi Bagus Saputra"
+  ],
+  "blurb": "A spiral wind turbine built and tested for places with little wind.",
+  "photo": "undiksha-4",
+  "focus": 50
+ },
+ {
+  "id": "undiksha-5",
+  "name": "HELIANTHUS",
+  "project": "HEXACELL: Optimization of a Modified Single-Chamber Microbial Fuel Cell with a Hexagonal Anode and Spiral Chamber for the Conversion of Food Waste into Renewable Electrical Energy",
+  "category": "Science Project",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Biology and Marine Fisheries",
+  "supervisors": [
+   "Dr. Ida Ayu Putu Suryanti, S.Si., M.Si,"
+  ],
+  "leader": "I Kadek Agus Ripaldi",
+  "members": [
+   "I Kadek Agus Ripaldi",
+   "Cokorda Istri Nanda Dwi Prasanthi Pemayun"
+  ],
+  "blurb": "A microbial fuel cell that turns banana peel waste into electricity.",
+  "photo": "undiksha-5",
+  "focus": 50
+ },
+ {
+  "id": "undiksha-6",
+  "name": "Ganesha KineTech",
+  "project": "Smart Kinematic Tracker: Developing a 3D-Printed, IoT-Enabled Physics Learning Toolkit for Precision Linear Motion and Friction Analysis",
+  "category": "Science Project",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Physics",
+  "supervisors": [
+   "Dr. I Gede Aris Gunadi., S.Si.,M.Kom"
+  ],
+  "leader": "Agus Sanputra Zega",
+  "members": [
+   "Agus Sanputra Zega",
+   "Jepri Ardianto Gulo"
+  ],
+  "blurb": "A 3D-printed physics kit that tracks motion and measures friction on an inclined plane.",
+  "photo": "undiksha-6",
+  "focus": 100
+ },
+ {
+  "id": "undiksha-7",
+  "name": "ChromaTrap-AMP",
+  "project": "ChromaTrap-AMP",
+  "category": "Capstone Design",
+  "uni": "UNDIKSHA",
+  "university": "Universitas Pendidikan Ganesha",
+  "department": "Department of Mathematics",
+  "supervisors": [
+   "Made Dwipa Kusuma Maharani, S.Tr.Pi., M.P."
+  ],
+  "leader": "Imanuel Andrianto Putra",
+  "members": [
+   "Imanuel Andrianto Putra",
+   "Wildhan Tri Rama",
+   "Mohammad Ainur Rofiq"
+  ],
+  "blurb": "Two 3D-printed insect traps that work with color, scent and a one-way funnel.",
+  "photo": "undiksha-7",
+  "focus": 100
+ },
+ {
+  "id": "undana",
+  "name": "CENDANA SQUAD",
+  "project": "Timor AquaMap",
+  "category": "Capstone Design",
+  "uni": "UNDANA",
+  "university": "Universitas Nusa Cendana",
+  "department": "Department of Chemistry Education",
+  "supervisors": [
+   "Heru Christianto, S.Pd., M.Pd."
+  ],
+  "leader": "Juanda Nifeldi Kueain",
+  "members": [
+   "Juanda Nifeldi Kueain",
+   "Maria Widiana Jemut",
+   "Fitria Adriyani Abubekar"
+  ],
+  "blurb": "A digital map comparing the pH and TDS of bottled drinking water made in Kupang.",
+  "photo": "undana",
+  "focus": 100
+ },
+ {
+  "id": "unram",
+  "name": "Valence Squad",
+  "project": "Element Quest: An Augmented Reality–Enhanced Snakes and Ladders Game for Learning Chemical Elements",
+  "category": "Capstone Design",
+  "uni": "UNRAM",
+  "university": "Universitas Mataram",
+  "department": "Department of Chemistry Education",
+  "supervisors": [
+   "Aruna Akbar Zhafransyah, M.Pd"
+  ],
+  "leader": "Dina Safira",
+  "members": [
+   "Dina Safira",
+   "Bayu Hadiatma Fasya",
+   "Nadia"
+  ],
+  "blurb": "Snakes and ladders with augmented reality for learning the chemical elements.",
+  "photo": "unram",
+  "focus": 60
+ },
+ {
+  "id": "sdu-1",
+  "name": "LuminaSense",
+  "project": "LuminaSense",
+  "category": "Capstone Design",
+  "uni": "SDU",
+  "university": "Universitas Sanata Dharma",
+  "department": "Chemistry Education",
+  "supervisors": [
+   "Monica Cahyaning Ratri"
+  ],
+  "leader": "Andrian Turnip",
+  "members": [
+   "Andrian Turnip",
+   "Egia Desnita Rehulina Sinaga",
+   "Gabriela Rafunsellia Denata"
+  ],
+  "blurb": "Lab activities that show how glucose and cholesterol can be detected non-invasively.",
+  "photo": "sdu-1",
+  "focus": 100
+ },
+ {
+  "id": "sdu-2",
+  "name": "PHORIA",
+  "project": "pH-UNO",
+  "category": "Capstone Design",
+  "uni": "SDU",
+  "university": "Universitas Sanata Dharma",
+  "department": "Chemistry Education",
+  "supervisors": [
+   "Monica Cahyaning Ratri"
+  ],
+  "leader": "Adriliansyah Pratama",
+  "members": [
+   "Adriliansyah Pratama",
+   "Anna Albertina Waruwu",
+   "Chelsyea Donna Aprillia"
+  ],
+  "blurb": "An Uno-style card game paired with simple experiments on acids and bases.",
+  "photo": "sdu-2",
+  "focus": 100
+ }
+]
