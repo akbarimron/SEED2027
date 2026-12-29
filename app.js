@@ -130,7 +130,7 @@ const COMMITTEE = [
   { name: "Dr. Iqbal Mustapha, M.Si.", affil: "Universitas Pendidikan Indonesia, Indonesia", role: "Steering Committee", group: "Steering" },
   { name: "Triannisa Rahmawati, S.Pd., M.Si.", affil: "Universitas Pendidikan Indonesia, Indonesia", role: "Secretary / Treasurer", group: "Secretariat" },
   { name: "Sun Yeol Lee", affil: "Sogang University, Korea", role: "Secretary / Treasurer", group: "Secretariat" },
-  { name: "Jeongmi Kim", affil: "Sogang University, Korea", role: "Secretary / Treasurer", group: "Secretariat" },
+  { name: "Jeongmi Kim / Sungmin Kim", affil: "Sogang University, Korea", role: "Secretary / Treasurer", group: "Secretariat" },
   { name: "Miarti Khikmatun Nais, M.Pd.", affil: "Universitas Pendidikan Indonesia, Indonesia", role: "Secretariat Division", group: "Secretariat" },
   { name: "Hyeyoung Kim", affil: "SEWB / Sogang University, Korea", role: "Secretariat Division", group: "Secretariat" },
   { name: "Rosi Oktiani, M.Pd.", affil: "Universitas Pendidikan Indonesia, Indonesia", role: "Program Division", group: "Program" },
@@ -241,6 +241,100 @@ function filterCommittee(group, btn) {
   renderCommittee(group);
 }
 
+const HOTELS = [
+  {
+    name: "Isola Resort UPI",
+    stars: "3-Star · On-Campus",
+    tier: "Budget",
+    rating: "8.3 / 10",
+    price: "Rp350.000 – Rp650.000",
+    distance: "~3 min walk (Inside UPI)",
+    address: "Jl. Dr. Setiabudhi No. 229, UPI Campus, Bandung",
+    maps: "https://maps.google.com/?q=Isola+Resort+UPI+Bandung"
+  },
+  {
+    name: "Travello Hotel Bandung",
+    stars: "3-Star",
+    tier: "Budget",
+    rating: "8.3 / 10",
+    price: "Rp460.000 – Rp750.000",
+    distance: "~3 min drive (~0.5 km)",
+    address: "Jl. Dr. Setiabudhi No. 268, Ledeng, Bandung",
+    maps: "https://maps.google.com/?q=Travello+Hotel+Bandung+Setiabudhi"
+  },
+  {
+    name: "The Cipaku Garden Hotel",
+    stars: "3-Star",
+    tier: "Budget",
+    rating: "8.4 / 10",
+    price: "Rp500.000 – Rp700.000",
+    distance: "~5 min drive (~1.0 km)",
+    address: "Jl. Cipaku Indah X No. 2–4, Ledeng, Bandung",
+    maps: "https://maps.google.com/?q=The+Cipaku+Garden+Hotel+Bandung"
+  },
+  {
+    name: "Banana Inn Hotel Bandung",
+    stars: "4-Star",
+    tier: "Mid-Range",
+    rating: "8.1 / 10",
+    price: "Rp600.000 – Rp800.000",
+    distance: "~5 min drive (~1.0 km)",
+    address: "Jl. Dr. Setiabudhi No. 191, Gegerkalong, Bandung",
+    maps: "https://maps.google.com/?q=Banana+Inn+Hotel+Bandung"
+  },
+  {
+    name: "GH Universal Hotel Bandung",
+    stars: "5-Star",
+    tier: "Luxury",
+    rating: "8.5 / 10",
+    price: "Rp750.000 – Rp1.300.000",
+    distance: "~5 min drive (~1.2 km)",
+    address: "Jl. Dr. Setiabudhi No. 376, Ledeng, Bandung",
+    maps: "https://maps.google.com/?q=GH+Universal+Hotel+Bandung"
+  },
+  {
+    name: "Grand Mercure Bandung Setiabudi",
+    stars: "5-Star",
+    tier: "Luxury",
+    rating: "8.7 / 10",
+    price: "Rp900.000 – Rp1.400.000",
+    distance: "~5 min drive (~0.9 km)",
+    address: "Jl. Dr. Setiabudhi No. 269–275, Isola, Bandung",
+    maps: "https://maps.google.com/?q=Grand+Mercure+Bandung+Setiabudi"
+  }
+];
+
+// 3b. Render Nearby Hotels with Interactive Tier Filter
+function renderHotels(tier = "All") {
+  const grid = document.getElementById("hotels-grid");
+  if (!grid) return;
+  const list = tier === "All" ? HOTELS : HOTELS.filter(h => h.tier === tier);
+  grid.innerHTML = list.map(h => `
+    <article class="hotel-card">
+      <div class="hotel-top">
+        <span class="hotel-stars">${h.stars}</span>
+        <span class="hotel-rating">★ ${h.rating}</span>
+      </div>
+      <h3 class="hotel-name">${h.name}</h3>
+      <div class="hotel-dist">${h.distance}</div>
+      <div class="hotel-addr">${h.address}</div>
+      <div class="hotel-foot">
+        <div>
+          <div class="hotel-price-lbl">Est. Price / Night</div>
+          <div class="hotel-price">${h.price}</div>
+        </div>
+        <a class="hotel-map-btn" href="${h.maps}" target="_blank" rel="noopener">Maps →</a>
+      </div>
+    </article>
+  `).join("");
+}
+
+function filterHotels(tier, btn) {
+  document.querySelectorAll("#hotel-filters .pill-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderHotels(tier);
+}
+
 // 4. Generic Tab Switcher (About & Schedule)
 function switchTab(groupSelector, targetId, btn) {
   const root = document.querySelector(groupSelector);
@@ -331,6 +425,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initCountdown();
   renderSpeakers("All");
   renderCommittee("All");
+  renderHotels("All");
   initScrollSpy();
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 });
