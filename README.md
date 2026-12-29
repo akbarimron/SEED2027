@@ -1,14 +1,35 @@
-# S.E.E.D. Indonesia 2027 — Official Website
+# S.E.E.D. 2027 website
 
-**Sustainable Ideas through Education, Engineering, and Design**  
-January 13–15, 2027 · Fablab Edu & FPMIPA A Building (JICA), Universitas Pendidikan Indonesia, Bandung
+Sustainable Ideas through Education, Engineering, and Design. January 13–15, 2027, Universitas Pendidikan Indonesia, Bandung.
 
-## Highlights
-- **Direct Flat Navigation** (zero dropdowns) with live scroll-spy and responsive mobile drawer
-- **Proposal-Matched Visual Theme** (`#1B512D` deep forest green, `#6A9B52` sage green, `#F6F6EE` geometric cream canvas, `#EAE815` yellow accent, Poppins typography)
-- **Interactive Modules**: Live countdown to Opening Day, Welcome Message reader modal, About/Scope/Purpose interactive tabs, 14 Invited Speakers filter & session modal, 3-Day Schedule + Parallel ToT/EC + Competition Rooms switcher, 29 Organizing Committee division filter, Participating Universities & official logos, interactive Google Maps venue embed, and Sponsorship Packages comparison table.
+Built with React 19, React Router, Motion and Vite.
 
-## Deployment (GitHub Pages / Vercel)
-This is a zero-build static website (`index.html`, `styles.css`, `app.js`, `assets/`).
-- **GitHub Pages:** Go to **Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`**.
-- **Vercel / Netlify:** Import this repository directly with no build command required.
+## Run it
+
+```
+pnpm install
+pnpm dev
+```
+
+`pnpm build` writes the finished site to `dist/`.
+
+## Change the content
+
+All text and data live in `src/data/`. No page code needs to change.
+
+| File | What it holds |
+| --- | --- |
+| `event.js` | Dates, registration link, guideline, map, contacts, about text, stages |
+| `competition.js` | Categories, scoring, fees, awards, document requirements, terms |
+| `program.js` | Three-day agenda, parallel sessions, competition rooms |
+| `people.js` | Speakers, committee, welcome letters |
+| `teams.json` | Participating teams, with a one-sentence description in `blurb` |
+| `travel.js` | Hotels, routes to UPI, venue photos |
+
+Team photos are in `public/img/teams/` as `<id>.webp` (large) and `<id>-sm.webp` (560 px wide). To add a missing photo, save both files and set `photo` to that id in `teams.json`.
+
+Never add participants' email addresses, phone numbers or birth dates to these files: everything here is public.
+
+## Deploy
+
+The site runs on Vercel. `vercel deploy --prod` publishes a new version. `vercel.json` sends every address to the app, so links such as `/program?day=2` open directly.
