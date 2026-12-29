@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S.E.E.D. Indonesia 2027 — Sustainable Ideas through Education, Engineering, and Design</title>
+  <meta name="description" content="S.E.E.D. Indonesia 2027 International Capstone Design & Science Project Competition at Fablab Edu & FPMIPA, Universitas Pendidikan Indonesia, January 13–15, 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ======================================================================
+     DIRECT FLAT NAVIGATION (NO DROPDOWNS)
+     ====================================================================== -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="nav-brand" href="#home">
+      <img src="assets/seed_sprout_logo.png" alt="S.E.E.D. Logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-title">S.E.E.D. 2027</span>
+        <span class="nav-brand-sub">Indonesia · UPI</span>
+      </div>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#welcome">Welcome</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#competition">Competition</a></li>
+        <li><a href="#committee">Committee</a></li>
+        <li><a href="#participants">Partners</a></li>
+        <li><a href="#venue">Venue</a></li>
+        <li><a href="#sponsorship">Sponsorship</a></li>
+        <li><a href="#register" class="nav-cta">Register</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" onclick="toggleDrawer()" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-drawer" class="mobile-drawer">
+  <div class="mobile-drawer-grid">
+    <a href="#home" onclick="closeDrawer()">Home</a>
+    <a href="#welcome" onclick="closeDrawer()">Welcome Message</a>
+    <a href="#about" onclick="closeDrawer()">About S.E.E.D.</a>
+    <a href="#speakers" onclick="closeDrawer()">Invited Speakers</a>
+    <a href="#schedule" onclick="closeDrawer()">3-Day Schedule</a>
+    <a href="#competition" onclick="closeDrawer()">Competition &amp; Awards</a>
+    <a href="#committee" onclick="closeDrawer()">Organizing Committee</a>
+    <a href="#participants" onclick="closeDrawer()">Universities &amp; Logos</a>
+    <a href="#venue" onclick="closeDrawer()">Venue &amp; Map</a>
+    <a href="#sponsorship" onclick="closeDrawer()">Sponsorship</a>
+    <a href="#register" class="nav-cta" onclick="closeDrawer()">Register &amp; Contact</a>
+  </div>
+</div>
+
+<!-- ======================================================================
+     HERO SECTION (PROPOSAL COVER STYLE)
+     ====================================================================== -->
+<section id="home" class="hero">
+  <div class="hero-bg-photo" aria-hidden="true"></div>
+  <div class="hero-diagonal" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-top-pill">
+      <img src="assets/top_logos_pill.png" alt="UPI, Sogang University, Scientists Engineers Without Borders Korea, LUPIC, Fablab Edu">
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker"><span class="live-dot"></span> International Competition · LUPIC ASEAN–Korea</div>
+        <div class="hero-pre">Capstone Design &amp; Science Project Competition</div>
+        <h1>S.E.E.D. <span>INDONESIA 2027</span></h1>
+        <p class="hero-lead">
+          <strong>Sustainable Ideas through Education, Engineering, and Design.</strong>
+          Connecting university &amp; high-school innovators, educators, and international experts to co-create real-world sustainable prototypes at Universitas Pendidikan Indonesia.
+        </p>
+
+        <div class="hero-meta">
+          <div class="meta-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            January 13–15, 2027
+          </div>
+          <div class="meta-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Fablab Edu &amp; FPMIPA A, UPI Bandung
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#register">Register Now →</a>
+          <a class="btn btn-glass" href="#schedule">Explore Schedule</a>
+          <a class="btn btn-glass" href="#sponsorship">Sponsorship</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img class="hero-card-logo" src="assets/seed_sprout_logo.png" alt="S.E.E.D. Sprout Emblem">
+        <div class="hero-card-brand">S.E.E.D.</div>
+        <div class="hero-card-year">2027</div>
+        <div class="hero-card-line"></div>
+        <div class="cd-heading">Countdown to Opening Day</div>
+        <div class="cd-grid">
+          <div class="cd-cell"><div class="cd-val" id="cd-d">--</div><div class="cd-lbl">Days</div></div>
+          <div class="cd-cell"><div class="cd-val" id="cd-h">--</div><div class="cd-lbl">Hours</div></div>
+          <div class="cd-cell"><div class="cd-val" id="cd-m">--</div><div class="cd-lbl">Mins</div></div>
+          <div class="cd-cell"><div class="cd-val" id="cd-s">--</div><div class="cd-lbl">Secs</div></div>
+        </div>
+        <div class="hero-card-foot">
+          Hosted by <strong>Fablab Edu, UPI</strong> under the supervision of <strong>Sogang University, South Korea</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK IMPACT STATS -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-box"><div class="stat-num">3 Days</div><div class="stat-txt">Jan 13–15, 2027</div></div>
+      <div class="stat-box"><div class="stat-num">2 Tracks</div><div class="stat-txt">Capstone &amp; Science</div></div>
+      <div class="stat-box"><div class="stat-num">11</div><div class="stat-txt">Partner Universities</div></div>
+      <div class="stat-box"><div class="stat-num">14</div><div class="stat-txt">International Speakers</div></div>
+      <div class="stat-box"><div class="stat-num">ID × KR</div><div class="stat-txt">LUPIC Collaboration</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================================
+     WELCOME MESSAGES
+     ====================================================================== -->
+<section id="welcome" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Greetings</span>
+        <h2 class="section-title">Welcome Messages</h2>
+        <p class="section-desc">Words of welcome from the Program Director of LUPIC and the Founder &amp; Chair of S.E.E.D.</p>
+      </div>
+    </div>
+
+    <div class="welcome-grid">
+      <article class="welcome-card">
+        <div class="welcome-top">
+          <div class="portrait-frame">
+            <img src="assets/speakers/won-koo-lee.jpg" alt="Prof. Won Koo Lee">
+          </div>
+          <div>
+            <div class="welcome-name">Prof. Won Koo Lee</div>
+            <div class="welcome-role">Co-Chair, S.E.E.D. Indonesia 2027 · Program Director, LUPIC</div>
+            <div class="welcome-affil">Professor, Sogang University, Korea</div>
+          </div>
+        </div>
+        <p class="welcome-quote">
+          "A seed may seem small, yet within it lies the potential to grow into a towering tree that bears fruit and shelters generations to come. Join us in Bandung as we plant the seeds of tomorrow's breakthroughs and empower the next generation of global innovators."
+        </p>
+        <button class="btn-link" onclick="openWelcomeModal('wonkoo')">Read Full Message →</button>
+      </article>
+
+      <article class="welcome-card">
+        <div class="welcome-top">
+          <div class="portrait-frame">
+            <img src="assets/speakers/kwanwoo-shin-bw.png" alt="Prof. Kwanwoo Shin">
+          </div>
+          <div>
+            <div class="welcome-name">Prof. Kwanwoo Shin</div>
+            <div class="welcome-role">Founder &amp; Chair, S.E.E.D. · SEWB Korea</div>
+            <div class="welcome-affil">Professor, Sogang University, Korea</div>
+          </div>
+        </div>
+        <p class="welcome-quote">
+          "S.E.E.D. Indonesia is not merely a competition. It is a transformative step toward reimagining science and technology education — away from rote learning and toward student-centered, creativity-driven learning across Indonesia and Southeast Asia."
+        </p>
+        <button class="btn-link" onclick="openWelcomeModal('kwanwoo')">Read Full Message →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     ABOUT, SCOPE, PURPOSE & OUTPUTS (INTERACTIVE TABS)
+     ====================================================================== -->
+<section id="about" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">01 – 04 · Program Overview</span>
+        <h2 class="section-title">About S.E.E.D. Indonesia 2027</h2>
+      </div>
+      <div class="pill-tabs" role="tablist">
+        <button class="pill-tab active" onclick="switchTab('#about', 'about-bg', this)">Background</button>
+        <button class="pill-tab" onclick="switchTab('#about', 'about-scope', this)">Scope of Activities</button>
+        <button class="pill-tab" onclick="switchTab('#about', 'about-po', this)">Purpose &amp; Outputs</button>
+      </div>
+    </div>
+
+    <div id="about-bg" class="tab-view active">
+      <div class="about-card">
+        <div class="about-paragraphs">
+          <p>
+            In an era of rapid technological change, higher education must equip students not only with theoretical knowledge, but also with strong practical and problem-solving skills. Supporting this mission, <strong>Fablab Edu at Universitas Pendidikan Indonesia (UPI)</strong> continues to grow as a center for hands-on learning, digital fabrication, and educational innovation, strengthened by its close partnership with <strong>Sogang University (South Korea)</strong> under the <strong>Leading University Project for International Cooperation (LUPIC)</strong>. Building on the success of <strong>S.E.E.D. 2025</strong>, Fablab Edu UPI is proud to organize <strong>S.E.E.D. 2027 on January 13–15, 2027</strong> as a regular international agenda that sustains collaborative project-based learning and expands its reach across more universities.
+          </p>
+          <p>
+            Because undergraduate (S1) students often struggle to connect classroom concepts with real community or industry needs, many promising ideas stop short without a proper platform for testing and feedback. To bridge this gap, <strong>S.E.E.D. 2027</strong> integrates competitive project showcases—specifically in <strong>Capstone Design</strong> and <strong>Science Competition Projects</strong>—with <strong>Guest Lectures</strong> from academic and industry experts. Through this synergy between Sogang University, Fablab Edu UPI, and LUPIC partner institutions, the program provides a consistent space for students to build real-world prototypes, gain global perspectives, and nurture a sustainable ecosystem for young innovators.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="about-scope" class="tab-view">
+      <div class="scope-grid">
+        <div class="scope-card dark">
+          <div class="scope-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+          <h3>Capstone Design Competition</h3>
+          <p>Focuses on engineering, digital fabrication, and product development. Students present functional prototypes or design solutions created to solve real-world problems in education, technology, or daily life.</p>
+        </div>
+        <div class="scope-card sage">
+          <div class="scope-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 3h6"/><path d="M10 3v6.5L5.5 18a2 2 0 0 0 1.7 3h9.6a2 2 0 0 0 1.7-3L14 9.5V3"/></svg></div>
+          <h3>Science Competition Project</h3>
+          <p>Focuses on scientific research, experiments, and STEM innovations. University and high-school teams showcase creative science projects, teaching aids, and applied research findings.</p>
+        </div>
+        <div class="scope-card dark">
+          <div class="scope-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <h3>Guest Lecture &amp; ToT Series</h3>
+          <p>Features interactive lectures and Training of Trainers (ToT) delivered by invited international professors and experts from Sogang University, SEWB Korea, partner campuses, and LUPIC.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="about-po" class="tab-view">
+      <div class="po-grid">
+        <div class="po-panel">
+          <h3>Main Purposes</h3>
+          <ul class="po-list">
+            <li><span class="po-num">01</span><div><strong>Sustain International Collaboration:</strong> Continue the momentum from S.E.E.D. 2025 and strengthen partnerships between Sogang University, Fablab Edu UPI, partner universities, and Regional Hub Universities (RHU) under LUPIC.</div></li>
+            <li><span class="po-num">02</span><div><strong>Encourage Hands-On Innovation:</strong> Motivate undergraduate (S1) and graduate (S2) students to translate academic knowledge into practical prototypes and impactful science projects.</div></li>
+            <li><span class="po-num">03</span><div><strong>Provide a Platform for Academic Exchange:</strong> Connect students and lecturers across universities to share ideas, learn new skills through guest lectures, and receive expert feedback.</div></li>
+          </ul>
+        </div>
+        <div class="po-panel">
+          <h3>Expected Outputs</h3>
+          <ul class="po-list">
+            <li><span class="po-num sage-bg">01</span><div><strong>Innovative Prototypes &amp; Science Projects:</strong> Functional capstone prototypes and STEM projects ready for further community or educational development.</div></li>
+            <li><span class="po-num sage-bg">02</span><div><strong>Stronger Inter-University Network:</strong> Closer academic ties and joint-program opportunities across UPI, Sogang University, RHU, SDU, and participating campuses.</div></li>
+            <li><span class="po-num sage-bg">03</span><div><strong>Enhanced Student Competencies:</strong> Improved practical engineering, presentation, and problem-solving skills through competition pitching and mentorship.</div></li>
+            <li><span class="po-num sage-bg">04</span><div><strong>Program Sustainability:</strong> Documentation and evaluation ensuring S.E.E.D. continues as a recurring flagship program of Fablab Edu UPI.</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     INVITED SPEAKERS (INTERACTIVE FILTER + SESSION MODAL)
+     ====================================================================== -->
+<section id="speakers" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">07 · International Faculty &amp; Experts</span>
+        <h2 class="section-title">Invited Speakers &amp; Judges</h2>
+        <p class="section-desc">Click any speaker card to view their scheduled lecture or workshop session.</p>
+      </div>
+      <div id="speaker-filters" class="pill-tabs">
+        <button class="pill-tab active" onclick="filterSpeakers('All', this)">All (14)</button>
+        <button class="pill-tab" onclick="filterSpeakers('Korea', this)">South Korea (10)</button>
+        <button class="pill-tab" onclick="filterSpeakers('Indonesia', this)">Indonesia (3)</button>
+        <button class="pill-tab" onclick="filterSpeakers('USA', this)">USA (1)</button>
+      </div>
+    </div>
+
+    <div id="speakers-grid" class="speakers-grid"></div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     INTERACTIVE 3-DAY SCHEDULE
+     ====================================================================== -->
+<section id="schedule" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">08 · Program Agenda</span>
+        <h2 class="section-title">3-Day Event Schedule</h2>
+        <p class="section-desc">Switch between days, parallel ToT/Student workshops, and Day 2 competition rooms.</p>
+      </div>
+      <div class="pill-tabs">
+        <button class="pill-tab active" onclick="switchTab('#schedule', 'sch-d1', this)">Day 1 · Jan 13</button>
+        <button class="pill-tab" onclick="switchTab('#schedule', 'sch-d1p', this)">Day 1 Parallel</button>
+        <button class="pill-tab" onclick="switchTab('#schedule', 'sch-d2', this)">Day 2 · Jan 14</button>
+        <button class="pill-tab" onclick="switchTab('#schedule', 'sch-d2r', this)">Day 2 Rooms</button>
+        <button class="pill-tab" onclick="switchTab('#schedule', 'sch-d3', this)">Day 3 · Jan 15</button>
+        <button class="pill-tab" onclick="switchTab('#schedule', 'sch-d3p', this)">Day 3 Parallel</button>
+      </div>
+    </div>
+
+    <!-- Day 1 Main -->
+    <div id="sch-d1" class="tab-view active">
+      <div class="sched-timeline">
+        <div class="sched-item"><span class="sched-time">12:30 – 13:30</span><div class="sched-act">Booth Setup, Coffee &amp; Networking</div></div>
+        <div class="sched-item"><span class="sched-time">13:30 – 14:30</span><div class="sched-act">Participant Registration</div></div>
+        <div class="sched-item major"><span class="sched-time">14:30 – 15:30</span><div class="sched-act">Parallel Session I (ToT Lecturer &amp; EC Student)</div><div class="sched-note">See "Day 1 Parallel" tab for full speaker topics</div></div>
+        <div class="sched-item"><span class="sched-time">15:30 – 15:50</span><div class="sched-act">Coffee Break</div></div>
+        <div class="sched-item major"><span class="sched-time">15:50 – 16:50</span><div class="sched-act">Parallel Session II (ToT Lecturer &amp; EC Student)</div><div class="sched-note">STEAM Fashion/Craft, Startup Interdisciplinary Major &amp; Design Thinking</div></div>
+        <div class="sched-item"><span class="sched-time">16:50 – 17:20</span><div class="sched-act">FabLab, Microteaching Site Tour &amp; Instrumental Visitation</div></div>
+        <div class="sched-item"><span class="sched-time">17:20 – 19:00</span><div class="sched-act">Prayer Time &amp; Welcome Dinner</div></div>
+        <div class="sched-item major"><span class="sched-time">19:00 – 20:00</span><div class="sched-act">S.E.E.D. Night: Ignite the Future &amp; Special Lecture</div><div class="sched-note">Opening Ceremony, Welcome Speech &amp; Special Lecture by Prof. Kwanwoo Shin</div></div>
+        <div class="sched-item major"><span class="sched-time">20:00 – 21:30</span><div class="sched-act">Meet the Makers &amp; S.E.E.D. Mixer</div><div class="sched-note">Speed Networking (Team Pitching) followed by Ice Breaking (Games &amp; Songs)</div></div>
+      </div>
+    </div>
+
+    <!-- Day 1 Parallel -->
+    <div id="sch-d1p" class="tab-view">
+      <div class="parallel-table-wrap">
+        <table class="parallel-table">
+          <thead>
+            <tr><th style="width:16%;">Time</th><th style="width:42%;">Parallel Session A: ToT (Lecturers)</th><th style="width:42%;">Parallel Session B: EC (Students)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>15:00 – 15:30</strong></td><td><strong>How to use 'Wain Box' in Education</strong><br><span class="sched-note">Dr. Dimas Gilang Ramadhani</span></td><td><strong>The Power of 3D Printers</strong><br><span class="sched-note">Maria Violita Sekar Ayu Kencana</span></td></tr>
+            <tr><td><strong>15:00 – 15:30</strong></td><td><strong>AI and Quantum in Chemistry</strong><br><span class="sched-note">Prof. Keunhong Jeong</span></td><td><strong>Arduino and Its Utilization in Digital Technology</strong><br><span class="sched-note">Sarath Kin</span></td></tr>
+            <tr><td><strong>15:30 – 15:50</strong></td><td colspan="2" style="text-align:center;font-weight:700;color:#1B512D;">Coffee Break</td></tr>
+            <tr><td><strong>15:50 – 16:20</strong></td><td><strong>From Asian Traditions to Sustainable Futures: STEAM Education through Fashion &amp; Craft in Korea and Indonesia</strong><br><span class="sched-note">Prof. Hyewon Park</span></td><td><strong>Design Thinking and Creativity</strong><br><span class="sched-note">Clara J. Choi</span></td></tr>
+            <tr><td><strong>16:20 – 16:50</strong></td><td><strong>Startup Interdisciplinary Major at Sogang University: Beyond Academia, Into the Real World</strong><br><span class="sched-note">Prof. Hosuk Sean Lee</span></td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Day 2 Main -->
+    <div id="sch-d2" class="tab-view">
+      <div class="sched-timeline">
+        <div class="sched-item"><span class="sched-time">08:00 – 09:00</span><div class="sched-act">Booth Setup, Coffee &amp; Networking</div></div>
+        <div class="sched-item major"><span class="sched-time">09:00 – 10:00</span><div class="sched-act">S.E.E.D. 2027 Opening Ceremony, Photo &amp; Rules Briefing</div></div>
+        <div class="sched-item major"><span class="sched-time">10:00 – 12:00</span><div class="sched-act">&lt;ROUND 1-1&gt; Parallel Competition Judging</div><div class="sched-note">Rooms #1–#4 (Capstone Design, Science Competition &amp; High School)</div></div>
+        <div class="sched-item"><span class="sched-time">12:00 – 13:00</span><div class="sched-act">Lunch Time</div></div>
+        <div class="sched-item major"><span class="sched-time">13:00 – 15:00</span><div class="sched-act">&lt;ROUND 1-2&gt; Parallel Competition Judging</div></div>
+        <div class="sched-item"><span class="sched-time">15:00 – 15:30</span><div class="sched-act">Announcement of Final 8 Teams &amp; Coffee Break</div></div>
+        <div class="sched-item major"><span class="sched-time">15:30 – 17:30</span><div class="sched-act">&lt;FINAL ROUND&gt; Public Presentation of Final 8</div></div>
+        <div class="sched-item"><span class="sched-time">17:30 – 19:00</span><div class="sched-act">Prayer Time &amp; Gala Dinner</div></div>
+        <div class="sched-item major"><span class="sched-time">19:00 – 20:20</span><div class="sched-act">S.E.E.D. Night: Illuminate the Impact &amp; Special Lecture</div><div class="sched-note">Prof. Hyewon Park: "From Here to the World: How Local Culture Shapes the Future of Fashion"</div></div>
+        <div class="sched-item major"><span class="sched-time">20:20 – 20:50</span><div class="sched-act">Grand Award Ceremony</div><div class="sched-note">Gold, Silver &amp; Bronze Medalists Announcement</div></div>
+      </div>
+    </div>
+
+    <!-- Day 2 Competition Rooms -->
+    <div id="sch-d2r" class="tab-view">
+      <div class="rooms-grid">
+        <div class="room-card">
+          <div class="room-badge">#1</div>
+          <div>
+            <div class="room-title">Capstone Design #1</div>
+            <div class="room-venue">Venue: Auditorium JICA</div>
+            <div class="room-chairs"><strong>Chaired by:</strong> Prof. Won Koo Lee · Clara J. Choi · Prof. Fitri Khoerunnisa, Ph.D.</div>
+          </div>
+        </div>
+        <div class="room-card">
+          <div class="room-badge">#2</div>
+          <div>
+            <div class="room-title">Capstone Design #2</div>
+            <div class="room-venue">Venue: Smartclass Room</div>
+            <div class="room-chairs"><strong>Chaired by:</strong> Prof. Kwanwoo Shin · Prof. Kyubong Jo · Bartolomeus Kristi B. P., M.Pd.</div>
+          </div>
+        </div>
+        <div class="room-card">
+          <div class="room-badge">#3</div>
+          <div>
+            <div class="room-title">Science Competition #1</div>
+            <div class="room-venue">Venue: Room S30X</div>
+            <div class="room-chairs"><strong>Chaired by:</strong> Prof. Keunhong Jeong · Prof. Hosuk Sean Lee · Cepi Kurniawan, Ph.D.</div>
+          </div>
+        </div>
+        <div class="room-card">
+          <div class="room-badge">#4</div>
+          <div>
+            <div class="room-title">High School Competition Room</div>
+            <div class="room-venue">Venue: FPMIPA A UPI</div>
+            <div class="room-chairs"><strong>Chaired by:</strong> Prof. Hyewon Park · Dr. Sunkyung Shin · Dr. Seongpil Jeong · Dr. Minsoo Maeng</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 3 Main -->
+    <div id="sch-d3" class="tab-view">
+      <div class="sched-timeline">
+        <div class="sched-item"><span class="sched-time">08:00 – 09:00</span><div class="sched-act">Booth Setup, Coffee &amp; Networking</div></div>
+        <div class="sched-item"><span class="sched-time">09:00 – 09:30</span><div class="sched-act">Day 3 Registration</div></div>
+        <div class="sched-item major"><span class="sched-time">09:30 – 10:30</span><div class="sched-act">Parallel Session III (ToT Lecturer &amp; EC Student)</div><div class="sched-note">FabLab Safety, Capstone in UPI, Biogas Plant &amp; Desalination Technology</div></div>
+        <div class="sched-item"><span class="sched-time">10:30 – 10:50</span><div class="sched-act">Coffee Break</div></div>
+        <div class="sched-item major"><span class="sched-time">10:50 – 11:50</span><div class="sched-act">Parallel Session IV (ToT Lecturer &amp; EC Student)</div><div class="sched-note">Interdisciplinary Capstone, FabLab Applied Research, AI Science Ed &amp; Career Level-Up</div></div>
+        <div class="sched-item major"><span class="sched-time">11:50 – 13:00</span><div class="sched-act">Closing Lunch &amp; Official Closing Ceremony</div></div>
+      </div>
+    </div>
+
+    <!-- Day 3 Parallel -->
+    <div id="sch-d3p" class="tab-view">
+      <div class="parallel-table-wrap">
+        <table class="parallel-table">
+          <thead>
+            <tr><th style="width:16%;">Time</th><th style="width:42%;">Parallel Session A: ToT (Lecturers)</th><th style="width:42%;">Parallel Session B: EC (Students)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>09:30 – 10:00</strong></td><td><strong>Introduction to the FabLab Ecosystem and Laboratory Safety Standards</strong><br><span class="sched-note">Maria Violita Sekar Ayu Kencana</span></td><td><strong>Project of Biogas Plant for Sustainable Renewable Energy in Developing Countries</strong><br><span class="sched-note">Dr. Minsoo Maeng</span></td></tr>
+            <tr><td><strong>10:00 – 10:30</strong></td><td><strong>Capstone Design Class in UPI</strong><br><span class="sched-note">Triannisa Rahmawati, S.Pd., M.Si.</span></td><td><strong>Application of Desalination Technology for Water Treatment</strong><br><span class="sched-note">Dr. Seongpil Jeong</span></td></tr>
+            <tr><td><strong>10:30 – 10:50</strong></td><td colspan="2" style="text-align:center;font-weight:700;color:#1B512D;">Coffee Break</td></tr>
+            <tr><td><strong>10:50 – 11:20</strong></td><td><strong>Interdisciplinary Capstone Design: Connecting Knowledge, Creating Impact</strong><br><span class="sched-note">Dr. Monica Cahyaning Ratri</span></td><td><strong>Science Education Using AI</strong><br><span class="sched-note">Prof. Kyubong Jo</span></td></tr>
+            <tr><td><strong>11:20 – 11:50</strong></td><td><strong>FabLab-Based Applied Research Development for Scientific Publications</strong><br><span class="sched-note">Sarath Kin</span></td><td><strong>Level Up Your Resume and Career by 200% with Your Capstone Project</strong><br><span class="sched-note">Dr. Sunkyung Shin</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     COMPETITION TRACKS, TIMELINE & AWARDS
+     ====================================================================== -->
+<section id="competition" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">09 · Tracks &amp; Recognition</span>
+        <h2 class="section-title">Competition &amp; Awards</h2>
+        <p class="section-desc">Teams of 2–3 Undergraduate or High School students accompanied by 1 faculty advisor compete for medals, certificates, and cash prizes.</p>
+      </div>
+    </div>
+
+    <div class="comp-grid">
+      <div class="about-card">
+        <h3 style="font-size:19px;font-weight:800;color:#1B512D;margin-bottom:8px;">Main Competition Awards</h3>
+        <p style="font-size:14px;color:#46604E;">Awarded across both competition tracks (<strong>Capstone Design Competition</strong> &amp; <strong>Science Competition Project</strong>) to celebrate excellence in engineering, sustainability, and real-world impact.</p>
+        <div class="awards-grid">
+          <div class="award-card">
+            <div class="award-medal medal-gold">1st</div>
+            <div class="award-title">Gold Award</div>
+            <div class="award-perks">Medal · Certificate · Cash Prize</div>
+          </div>
+          <div class="award-card">
+            <div class="award-medal medal-silver">2nd</div>
+            <div class="award-title">Silver Award</div>
+            <div class="award-perks">Medal · Certificate · Cash Prize</div>
+          </div>
+          <div class="award-card">
+            <div class="award-medal medal-bronze">3rd</div>
+            <div class="award-title">Bronze Award</div>
+            <div class="award-perks">Medal · Certificate · Cash Prize</div>
+          </div>
+        </div>
+        <div style="margin-top:20px;padding:14px 16px;background:#F2F8F3;border-radius:14px;border:1px solid #D2E2D5;font-size:13.2px;color:#23432E;">
+          <strong>Team Eligibility:</strong> 2–3 High School or Undergraduate students from the same or different study programs at the same School or University, accompanied by 1 faculty advisor.
+        </div>
+      </div>
+
+      <div class="timeline-card">
+        <div>
+          <span style="font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#EAE815;">Key Dates</span>
+          <h3 style="font-size:22px;font-weight:800;margin-top:4px;">Competition Timeline</h3>
+        </div>
+        <div class="timeline-steps">
+          <div class="t-step"><div class="t-date">Dec 9–31, 2026</div><div><div class="t-name">Team Registration</div><div class="t-sub">Online submission of team &amp; project proposal</div></div></div>
+          <div class="t-step"><div class="t-date">Jan 4–6, 2027</div><div><div class="t-name">Selection Stage</div><div class="t-sub">Review &amp; shortlisting by evaluation committee</div></div></div>
+          <div class="t-step"><div class="t-date">Jan 7, 2027</div><div><div class="t-name">Finalist Announcement</div><div class="t-sub">Official list of qualified competing teams</div></div></div>
+          <div class="t-step"><div class="t-date">Jan 13–15, 2027</div><div><div class="t-name">Final Event &amp; Awarding</div><div class="t-sub">Live prototype showcase at Fablab Edu &amp; FPMIPA UPI</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     ORGANIZING COMMITTEE DIRECTORY
+     ====================================================================== -->
+<section id="committee" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Leadership &amp; Divisions</span>
+        <h2 class="section-title">Organizing Committee</h2>
+        <p class="section-desc">Filter by division to explore our joint Indonesia–South Korea organizing committee.</p>
+      </div>
+      <div id="committee-filters" class="pill-tabs">
+        <button class="pill-tab active" onclick="filterCommittee('All', this)">All (29)</button>
+        <button class="pill-tab" onclick="filterCommittee('Leadership', this)">Co-Chairs</button>
+        <button class="pill-tab" onclick="filterCommittee('Steering', this)">Steering</button>
+        <button class="pill-tab" onclick="filterCommittee('Advisory', this)">Advisory</button>
+        <button class="pill-tab" onclick="filterCommittee('Secretariat', this)">Secretariat</button>
+        <button class="pill-tab" onclick="filterCommittee('Program', this)">Program &amp; Comp</button>
+        <button class="pill-tab" onclick="filterCommittee('Logistics', this)">Logistics</button>
+      </div>
+    </div>
+    <div id="committee-grid" class="committee-grid"></div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     PARTICIPATING UNIVERSITIES & OFFICIAL LOGOS
+     ====================================================================== -->
+<section id="participants" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">05 – 06 · Academic Network</span>
+        <h2 class="section-title">Participating Universities &amp; Partners</h2>
+        <p class="section-desc">Hosted by Fabrication Laboratory Education (Fablab Edu), Universitas Pendidikan Indonesia under the supervision of Sogang University, South Korea.</p>
+      </div>
+    </div>
+
+    <div class="uni-pills">
+      <div class="uni-pill"><span></span>Universitas Pendidikan Indonesia (UPI)</div>
+      <div class="uni-pill"><span></span>Universitas Negeri Semarang (UNNES)</div>
+      <div class="uni-pill"><span></span>Universitas Pendidikan Ganesha (Undiksha)</div>
+      <div class="uni-pill"><span></span>Universitas Sanata Dharma (SDU)</div>
+      <div class="uni-pill"><span></span>Universitas Lampung (Unila)</div>
+      <div class="uni-pill"><span></span>Universitas Maritim Raja Ali Haji (UMRAH)</div>
+      <div class="uni-pill"><span></span>Universitas Lambung Mangkurat (ULM)</div>
+      <div class="uni-pill"><span></span>Universitas Mulawarman (Unmul)</div>
+      <div class="uni-pill"><span></span>Universitas Negeri Manado (UNIMA)</div>
+      <div class="uni-pill"><span></span>Universitas Mataram (Unram)</div>
+      <div class="uni-pill"><span></span>Universitas Nusa Cendana (Undana)</div>
+    </div>
+
+    <div class="logos-stack">
+      <div class="logo-group">
+        <div class="logo-group-title">Sponsored by</div>
+        <div class="logo-pill-box"><img src="assets/logos_sponsored.png" alt="Sponsored by LUPIC, Ministry of Education Korea, NRF, Seoul Metropolitan Government"></div>
+      </div>
+      <div class="logo-group">
+        <div class="logo-group-title">Organized &amp; Co-organized by</div>
+        <div class="logo-pill-box"><img src="assets/logos_organized.png" alt="Organized and Co-organized by UPI, FPMIPA, Sogang University, SEWB Korea, ICCST, G-LAMP, Anchor, SAGE"></div>
+      </div>
+      <div class="logo-group">
+        <div class="logo-group-title">Collaborating Universities</div>
+        <div class="logo-pill-box"><img src="assets/logos_collaborators.png" alt="Collaborating Universities Logos"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     VENUE & DIRECTIONS
+     ====================================================================== -->
+<section id="venue" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Location &amp; Access</span>
+        <h2 class="section-title">Venue &amp; Transportation</h2>
+        <p class="section-desc">Located in the scenic northern highlands of Bandung at Universitas Pendidikan Indonesia.</p>
+      </div>
+    </div>
+
+    <div class="venue-grid">
+      <div class="venue-card">
+        <img class="venue-photo" src="assets/fpmipa_upi_clean.jpg" alt="Gedung A FPMIPA UPI Bandung">
+        <div class="venue-info">
+          <h3 style="font-size:19px;font-weight:800;color:#1B512D;">Fablab Edu &amp; FPMIPA A Building (JICA)</h3>
+          <p style="font-size:14px;color:#46604E;">
+            Chemistry &amp; Chemistry Education Program, FPMIPA A Building (JICA), 4th Floor<br>
+            Jl. Dr. Setiabudhi No. 229, Bandung, West Java, Indonesia 40154
+          </p>
+          <div class="venue-rooms">
+            <span class="venue-tag">Auditorium JICA</span>
+            <span class="venue-tag">Smartclass Room</span>
+            <span class="venue-tag">Fablab Edu</span>
+            <span class="venue-tag">Room S30X</span>
+          </div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-outline" href="https://maps.google.com/?q=FPMIPA+A+Universitas+Pendidikan+Indonesia+Bandung" target="_blank" rel="noopener">Open in Google Maps →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          title="FPMIPA UPI Bandung Map"
+          src="https://www.google.com/maps?q=FPMIPA+A+Universitas+Pendidikan+Indonesia+Bandung&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     SPONSORSHIP PACKAGES (V5 APPROVED)
+     ====================================================================== -->
+<section id="sponsorship" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="section-num">11 · Strategic Partnership</span>
+        <h2 class="section-title">Sponsorship Packages</h2>
+        <p class="section-desc">Partner with S.E.E.D. Indonesia 2027 to connect your brand with international universities, faculty, and young STEM innovators.</p>
+      </div>
+    </div>
+
+    <div class="sponsor-table-card">
+      <div class="sponsor-table-scroll">
+        <table class="sponsor-table">
+          <colgroup>
+            <col class="col-b"><col class="col-t"><col class="col-t"><col class="col-t">
+          </colgroup>
+          <thead>
+            <tr>
+              <th class="th-b">Benefit</th>
+              <th class="th-p"><div class="tier-t">PLATINUM</div><div class="tier-p">Rp50.000.000</div></th>
+              <th class="th-g"><div class="tier-t">GOLD</div><div class="tier-p">Rp25.000.000</div></th>
+              <th class="th-s"><div class="tier-t">SILVER</div><div class="tier-p">Rp10.000.000</div></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Speaking Slot</td><td class="col-p"><span class="txt-p">10 Minutes</span><span class="txt-sub">Keynote / brand talk</span></td><td><span class="txt-g">5 Minutes</span><span class="txt-sub">Greeting / spotlight</span></td><td><span class="txt-s">—</span></td></tr>
+            <tr><td>Logo on Backdrop, Banners &amp; Screens</td><td class="col-p"><span class="txt-p">XL (Priority)</span><span class="txt-sub">Prominent position</span></td><td><span class="txt-g">Large</span><span class="txt-sub">Secondary position</span></td><td><span class="txt-s">Standard</span><span class="txt-sub">Supporting position</span></td></tr>
+            <tr><td>Logo on T-Shirts, Certs &amp; Photobooth</td><td class="col-p"><span class="txt-p">All Items (XL)</span></td><td><span class="txt-g">All Items (M)</span></td><td><span class="txt-s">Certs &amp; Photobooth</span></td></tr>
+            <tr><td>MC Mentions</td><td class="col-p"><span class="txt-p">All Sessions</span><span class="txt-sub">Opening, Gala, Final, Awarding</span></td><td><span class="txt-g">3 Sessions</span><span class="txt-sub">Opening, Main, Awarding</span></td><td><span class="txt-s">2 Sessions</span><span class="txt-sub">Opening &amp; Awarding</span></td></tr>
+            <tr><td>Exhibition Booth</td><td class="col-p"><span class="txt-p">Priority Booth</span><span class="txt-sub">Prime location</span></td><td><span class="txt-g">Standard Table</span><span class="txt-sub">Exhibition area</span></td><td><span class="txt-s">Flyer Distribution</span></td></tr>
+            <tr><td>Video / Bumper Playback</td><td class="col-p"><span class="txt-p">Up to 60s</span><span class="txt-sub">Main sessions &amp; breaks</span></td><td><span class="txt-g">Up to 30s</span><span class="txt-sub">During breaks</span></td><td><span class="txt-s">Static Slide</span><span class="txt-sub">During breaks</span></td></tr>
+            <tr><td>Social Media Exposure</td><td class="col-p"><span class="txt-p">Dedicated Post</span><span class="txt-sub">Reels, Story &amp; Tag</span></td><td><span class="txt-g">Joint Post</span><span class="txt-sub">Story &amp; Tag</span></td><td><span class="txt-s">Thank-You Post</span><span class="txt-sub">With Tag</span></td></tr>
+            <tr><td>VIP Invitation</td><td class="col-p"><span class="txt-p">2 Guests</span></td><td><span class="txt-g">1 Guest</span></td><td><span class="txt-s">—</span></td></tr>
+            <tr><td>Appreciation &amp; Report</td><td class="col-p"><span class="txt-p">Plaque + Full Report</span><span class="txt-sub">Incl. hi-res docs</span></td><td><span class="txt-g">Plaque + Summary</span></td><td><span class="txt-s">E-Cert / Plaque</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sponsor-footnote">
+        <strong>Custom / In-Kind Sponsorship:</strong> Products, F&amp;B, vouchers, merch, equipment, or media partnerships are welcome with proportional benefits.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     REGISTRATION & CONTACT CTA
+     ====================================================================== -->
+<section id="register" class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>Ready to Join <span>S.E.E.D. Indonesia 2027</span>?</h2>
+        <p>Register your student team for Capstone Design or Science Project Competition, or reach out to our organizing committee for sponsorship and partnership inquiries.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="https://sites.google.com/upi.edu/seedindonesia2027/registration" target="_blank" rel="noopener">Open Registration Form →</a>
+          <a class="btn btn-glass" href="https://wa.me/6285315191639" target="_blank" rel="noopener">Chat via WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contact-cards">
+        <a class="contact-pill" href="https://wa.me/6281220781409" target="_blank" rel="noopener">
+          <div><div class="contact-name">Prof. Fitri Khoerunnisa, Ph.D.</div><div style="font-size:12px;color:#CBE4CE;">Co-Chair · Sponsorship &amp; Partnership</div></div>
+          <div class="contact-num">+62 812 2078 1409</div>
+        </a>
+        <a class="contact-pill" href="https://wa.me/6285315191639" target="_blank" rel="noopener">
+          <div><div class="contact-name">Triannisa Rahmawati, M.Si.</div><div style="font-size:12px;color:#CBE4CE;">Secretary · General &amp; Registration</div></div>
+          <div class="contact-num">+62 853 1519 1639</div>
+        </a>
+        <a class="contact-pill" href="https://wa.me/628561445278" target="_blank" rel="noopener">
+          <div><div class="contact-name">Qonita Mu'minah, S.Pd., M.Si.P.</div><div style="font-size:12px;color:#CBE4CE;">Competition Division</div></div>
+          <div class="contact-num">+62 856 1445 278</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">S.E.E.D. INDONESIA 2027</div>
+      <div class="footer-addr">Fablab Edu &amp; Chemistry Education Program, FPMIPA A Building (JICA), 4th Floor · Jl. Dr. Setiabudhi 229, Bandung</div>
+    </div>
+    <div class="footer-copy">© 2027 S.E.E.D. Indonesia · Universitas Pendidikan Indonesia &amp; Sogang University (LUPIC)</div>
+  </div>
+</footer>
+
+<!-- INTERACTIVE MODAL -->
+<div id="modal" class="modal-backdrop" onclick="closeModal(event)" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close modal">×</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
