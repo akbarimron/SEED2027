@@ -25,6 +25,7 @@ All text and data live in `src/data/`. No page code needs to change.
 | `people.js` | Speakers, committee, welcome letters |
 | `teams.json` | Participating teams, with a one-sentence description in `blurb` |
 | `travel.js` | Hotels, routes to UPI, venue photos |
+| `logos.js` | Sponsor, organizer and university logos, with files in `public/img/logos/` |
 
 Team photos are in `public/img/teams/` as `<id>.webp` (large) and `<id>-sm.webp` (560 px wide). To add a missing photo, save both files and set `photo` to that id in `teams.json`.
 

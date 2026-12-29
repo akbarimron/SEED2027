@@ -9,6 +9,7 @@ import { Dialog, Rise, Switch } from '../components/ui.jsx'
 import { ABOUT, ACTIVITIES, EVENT, LINKS, status } from '../data/event.js'
 import { AGENDA, DAYS } from '../data/program.js'
 import { WELCOME } from '../data/people.js'
+import { COLLABORATORS, ORGANIZERS, SPONSORS } from '../data/logos.js'
 import teams from '../data/teams.json'
 
 function Countdown() {
@@ -220,6 +221,27 @@ function Join() {
   )
 }
 
+const Logo = ({ id, name, w, h, alt = name }) => <Img src={`/img/logos/${id}.webp`} width={w} height={h} alt={alt} loading="lazy" style={{ '--w': w }} />
+
+function Backers() {
+  return (
+    <section className="backers">
+      <div className="wrap">
+        {[['sponsors', 'Sponsored by', SPONSORS], ['organizers', <>Organized and <span>co-organized</span> by</>, ORGANIZERS]].map(([id, title, list]) => (
+          <div className="backers-row" key={id}>
+            <h2>{title}</h2>
+            <ul className="marks">{list.map((l) => <li key={l.id}><Logo {...l} /></li>)}</ul>
+          </div>
+        ))}
+        <div className="backers-row">
+          <h2>Collaborating universities</h2>
+          <ul className="seals">{COLLABORATORS.map((l) => <li key={l.id}><Logo {...l} alt="" /><span>{l.name}</span></li>)}</ul>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export default function Home() {
   return (
     <>
@@ -232,6 +254,7 @@ export default function Home() {
       <TeamsRail />
       <Archive />
       <Join />
+      <Backers />
     </>
   )
 }
