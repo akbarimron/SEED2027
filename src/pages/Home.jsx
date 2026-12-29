@@ -3,7 +3,6 @@ import { Link } from 'react-router'
 import { AnimatePresence, motion } from 'motion/react'
 import { ArrowRight, ArrowUpRight, CalendarPlus, CaretDown } from '@phosphor-icons/react'
 import Sprout from '../components/Sprout.jsx'
-import Petals from '../components/Petals.jsx'
 import { Img } from '../components/Skeleton.jsx'
 import { Dialog, Rise, Switch } from '../components/ui.jsx'
 import { ABOUT, ACTIVITIES, EVENT, LINKS, status } from '../data/event.js'
@@ -202,8 +201,11 @@ function Archive() {
   )
 }
 
+const POSTER = 'Poster of the S.E.E.D. Indonesia 2027 Capstone Design and Science Project Competition, with who can join, the timeline, the venue and the contacts'
+
 function Join() {
   const s = status()
+  const [zoom, setZoom] = useState(false)
   return (
     <section className="join">
       <div className="wrap join-in">
@@ -215,8 +217,13 @@ function Join() {
             <a className="btn btn-line" href={LINKS.guideline} target="_blank" rel="noreferrer">Read the guideline <ArrowUpRight size={18} weight="bold" aria-hidden="true" /></a>
           </div>
         </div>
-        <Petals cols={5} rows={3} seed={2} />
+        <button type="button" className="poster" onClick={() => setZoom(true)} aria-label="Open the competition poster in full size">
+          <Img src="/img/poster-800.webp" width="800" height="1132" alt={POSTER} loading="lazy" />
+        </button>
       </div>
+      <Dialog open={zoom} onClose={() => setZoom(false)} label="Competition poster" className="dialog-poster">
+        <Img src="/img/poster.webp" width="1131" height="1600" alt={POSTER} />
+      </Dialog>
     </section>
   )
 }
@@ -235,7 +242,7 @@ function Backers() {
         ))}
         <div className="backers-row">
           <h2>Collaborating universities</h2>
-          <ul className="seals">{COLLABORATORS.map((l) => <li key={l.id}><Logo {...l} alt="" /><span>{l.name}</span></li>)}</ul>
+          <ul className="seals">{COLLABORATORS.map((l) => <li key={l.id}><Logo {...l} /></li>)}</ul>
         </div>
       </div>
     </section>
